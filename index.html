@@ -334,6 +334,23 @@
             <h2 class="panel-title" data-i18n="projectsTitle">Projeler</h2>
             <div class="projects-grid">
 
+                <!-- Kapak görseli eklemek için bu karta data-img="Images/MusicIntel/cover.png" niteliğini ekleyin -->
+                <div class="project-card" data-title="MUSICINTEL"
+                    data-title-tr="MUSICINTEL — Büyük Ölçekli Müzik Ağı Analizi (Apache Spark GraphFrames)"
+                    data-title-en="MUSICINTEL — Large-Scale Music Network Analysis (Apache Spark GraphFrames)"
+                    data-tech="APACHE SPARK, PYSPARK, GRAPHFRAMES, BIG DATA, PARQUET, DOCKER, PYTHON, MATPLOTLIB, SEABORN, JUPYTER"
+                    data-date-tr="Aralık 2026" data-date-en="December 2026"
+                    data-desc-tr="16,9 milyon gerçek dinleme olayı (Last.fm 1K) ve 114 bin şarkılık Spotify kataloğunu Apache Spark GraphFrames üzerinde birleştirerek 38.474 düğüm ve 929.736 kenardan oluşan büyük ölçekli bir kullanıcı–şarkı–sanatçı müzik ağı kurdum; Degree Analysis, PageRank, Connected Components ve 2-hop graf komşuluğu analizleri gerçekleştirdim."
+                    data-desc-en="Built a large-scale user–track–artist music network of 38,474 nodes and 929,736 edges on Apache Spark GraphFrames by combining 16.9 million real listening events (Last.fm 1K) with the 114K-track Spotify catalog; performed Degree Analysis, PageRank, Connected Components, and 2-hop graph neighborhood analyses."
+                    data-rich-content-id="musicintel-rich-content"
+                    data-gallery-id="musicintel-gallery-content"
+                    data-github="https://github.com/ttolga-a/BigData">
+                    <h3 class="card-title">MUSICINTEL — Büyük Ölçekli Müzik Ağı Analizi (Apache Spark GraphFrames)</h3>
+                    <div class="tech">APACHE SPARK, PYSPARK, GRAPHFRAMES, BIG DATA, PARQUET, DOCKER, PYTHON, MATPLOTLIB, SEABORN, JUPYTER</div>
+                    <div class="project-date">Aralık 2026</div>
+                    <div class="project-arrow">→</div>
+                </div>
+
                 <div class="project-card" data-title="AudioMetre" data-title-tr="AudioMetre" data-title-en="AudioMeter"
                     data-tech="PYTHON, Biyomedikal Mühendisliği, Elektrik-Elektronik, Gömülü Sistemler"
                     data-tech-tr="PYTHON, Biyomedikal Mühendisliği, Elektrik-Elektronik, Gömülü Sistemler"
@@ -580,6 +597,196 @@
             </div>
         </div>
 
+        <!-- MUSICINTEL Zengin İçerik (Gizli Şablon) -->
+        <div id="musicintel-rich-content" style="display:none;">
+            <!-- Türkçe -->
+            <div class="rich-lang-block" data-lang="tr">
+                <h3 class="rich-section-title">Genel Bakış</h3>
+                <p class="rich-paragraph">16,9 milyon gerçek dinleme olayı (Last.fm 1K) ve 114 bin şarkılık Spotify kataloğunu Apache Spark GraphFrames üzerinde birleştirerek 38.474 düğüm ve 929.736 kenardan oluşan büyük ölçekli bir kullanıcı–şarkı–sanatçı müzik ağı kurdum; Degree Analysis, PageRank, Connected Components ve 2-hop graf komşuluğu analizleri gerçekleştirdim.</p>
+
+                <h3 class="rich-section-title">Rolüm</h3>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">Aşama 5 — Graf Tabanlı Veri İşleme (GraphFrames) Sorumlusu</span>
+                    <span class="rich-entry-text">4 kişilik büyük veri ekibinde graf veri modelleme, büyük ölçekli graf algoritmaları, performans optimizasyonu ve analitik görselleştirme süreçlerini üstlendim.</span>
+                </div>
+
+                <h3 class="rich-section-title">Öne Çıkan Teknik Başarılar</h3>
+
+                <div class="rich-entry">
+                    <span class="rich-entry-title">1. Çift Modlu Büyük Veri Boru Hattı</span>
+                    <span class="rich-entry-text">16.936.134 ham dinleme olayını Spark'ta ağırlıklı kenarlara (play_count) sıkıştırıp, ekip içi ortak Parquet şemasıyla tam uyumlu ve 4 GB Docker RAM sınırına optimize edilmiş bir veri hattı kurdum (38.474 düğüm, 929.736 kenar).</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">2. İki Kademeli Tür Zenginleştirmesi</span>
+                    <span class="rich-entry-text">Dönem farklılığı olan Last.fm 1K ve Spotify 114K veri setlerini şarkı + sanatçı bazlı 2 kademeli LEFT JOIN ile birleştirerek sıfır veri kaybı ve sıfır satır çiftlenmesiyle müzik türü kapsamasını %8'den %62,4'e çıkardım.</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">3. Büyük Ölçekli Graf Algoritmaları &amp; Performans Optimizasyonu</span>
+                    <ul class="rich-sublist">
+                        <li>Degree Analysis ile ağın gerçek bir ölçekten bağımsız (Scale-Free / Power-Law) yapıda olduğunu doğruladım.</li>
+                        <li>929.736 kenar üzerinde PageRank analizini 11,6 saniyede, <code>checkpointInterval=1</code> ve Parquet lineage sıfırlama optimizasyonuyla Connected Components analizini 11,5 saniyede (%100 dev bileşen / giant component) tamamladım.</li>
+                    </ul>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">4. 2-Hop Graf Komşuluğu ve Ego-Ağ Görselleştirmesi</span>
+                    <span class="rich-entry-text">Herhangi bir makine öğrenmesi modeli eğitmeden yalnızca ağ topolojisi üzerinden hem albüm sadakatini (örn. Karma Police → Paranoid Android %75,9 örtüşme) hem de farklı sanatçı keşfini (cross-artist discovery) gösteren canlı demo ve 5 adet analitik görsel ürettim.</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">5. Test Odaklı Geliştirme (Smoke Testing)</span>
+                    <span class="rich-entry-text">Gerçek veriye geçmeden önce 17 düğümlük kontrollü bir mini graf üzerinde tüm graf algoritmalarını Python assert testleriyle doğruladım.</span>
+                </div>
+            </div>
+
+            <!-- English -->
+            <div class="rich-lang-block" data-lang="en" style="display:none;">
+                <h3 class="rich-section-title">Overview</h3>
+                <p class="rich-paragraph">Built a large-scale user–track–artist music network of 38,474 nodes and 929,736 edges on Apache Spark GraphFrames by combining 16.9 million real listening events (Last.fm 1K) with the 114K-track Spotify catalog; performed Degree Analysis, PageRank, Connected Components, and 2-hop graph neighborhood analyses.</p>
+
+                <h3 class="rich-section-title">My Role</h3>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">Stage 5 — Graph-Based Data Processing (GraphFrames) Lead</span>
+                    <span class="rich-entry-text">Led graph data modeling, large-scale graph algorithms, performance optimization, and analytical visualizations within a 4-person Big Data team.</span>
+                </div>
+
+                <h3 class="rich-section-title">Technical Highlights</h3>
+
+                <div class="rich-entry">
+                    <span class="rich-entry-title">1. Dual-Mode Big Data Pipeline</span>
+                    <span class="rich-entry-text">Compressed 16,936,134 raw listening events in Spark into weighted edges (play_count), building a pipeline fully aligned with the team's shared Parquet schema and optimized for a 4 GB Docker RAM limit (38,474 nodes, 929,736 edges).</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">2. Two-Stage Genre Enrichment</span>
+                    <span class="rich-entry-text">Joined the era-mismatched Last.fm 1K and Spotify 114K datasets via a two-stage track + artist LEFT JOIN, boosting music genre coverage from 8% to 62.4% with zero data loss and zero row duplication.</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">3. Large-Scale Graph Algorithms &amp; Performance Optimization</span>
+                    <ul class="rich-sublist">
+                        <li>Verified through Degree Analysis that the network exhibits a true Scale-Free / Power-Law structure.</li>
+                        <li>Completed PageRank across 929,736 edges in 11.6 seconds, and Connected Components in 11.5 seconds (100% giant component) using <code>checkpointInterval=1</code> and Parquet lineage truncation optimizations.</li>
+                    </ul>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">4. 2-Hop Graph Neighborhood &amp; Ego-Network Visualization</span>
+                    <span class="rich-entry-text">Without training any machine learning model, produced a live demo and 5 analytical visualizations purely from network topology, highlighting both album loyalty (e.g., Karma Police → Paranoid Android with 75.9% overlap) and cross-artist discovery.</span>
+                </div>
+                <div class="rich-entry">
+                    <span class="rich-entry-title">5. Test-Driven Development (Smoke Testing)</span>
+                    <span class="rich-entry-text">Validated every graph algorithm on a controlled 17-node mini graph using Python assert tests before running on the full dataset.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- MUSICINTEL Galeri Şablonu (Görsellerinizi Images/MusicIntel/ klasörüne ekleyip aşağıdaki <img> örneklerini aktif edebilirsiniz) -->
+        <div id="musicintel-gallery-content" style="display:none;">
+            <!-- Türkçe -->
+            <div class="rich-lang-block" data-lang="tr">
+                <p class="gallery-intro">MUSICINTEL projesi kapsamında üretilen ego-ağ diyagramı, derece dağılımı ve PageRank analitik görselleri için ayrılmış galeri alanı.</p>
+                <div class="project-gallery-grid">
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- Görsel eklemek için: <img src="Images/MusicIntel/ego-network.png" alt="Ego-Ağ Diyagramı"> -->
+                            <span class="gallery-slot-icon">🕸️</span>
+                            <span class="gallery-slot-hint">Görsel alanı — Ego-Ağ Diyagramı</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">2-Hop Ego-Ağ Diyagramı</span>
+                            <span class="gallery-slot-desc">Albüm sadakati (Karma Police → Paranoid Android %75,9 örtüşme) ve farklı sanatçı keşfi görselleştirmesi.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- Görsel eklemek için: <img src="Images/MusicIntel/degree-distribution.png" alt="Derece Dağılımı"> -->
+                            <span class="gallery-slot-icon">📈</span>
+                            <span class="gallery-slot-hint">Görsel alanı — Derece Dağılımı Grafiği</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">Degree Analysis (Scale-Free / Power-Law)</span>
+                            <span class="gallery-slot-desc">38.474 düğüm ve 929.736 kenar üzerinde ölçekten bağımsız ağ topolojisinin log-log dağılımı.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- Görsel eklemek için: <img src="Images/MusicIntel/pagerank.png" alt="PageRank Grafiği"> -->
+                            <span class="gallery-slot-icon">🏆</span>
+                            <span class="gallery-slot-hint">Görsel alanı — PageRank Sıralaması</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">PageRank Merkezilik Analizi</span>
+                            <span class="gallery-slot-desc">11,6 saniyede hesaplanan en yüksek etkili şarkı ve sanatçı düğümlerinin dağılımı.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- Görsel eklemek için: <img src="Images/MusicIntel/connected-components.png" alt="Connected Components"> -->
+                            <span class="gallery-slot-icon">🔗</span>
+                            <span class="gallery-slot-hint">Görsel alanı — Connected Components</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">Connected Components &amp; Tür Kapsaması</span>
+                            <span class="gallery-slot-desc">%100 dev bileşen (giant component) analizi ve 2 kademeli LEFT JOIN ile %8 → %62,4 tür zenginleştirme sonuçları.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- English -->
+            <div class="rich-lang-block" data-lang="en" style="display:none;">
+                <p class="gallery-intro">Reserved gallery space for the ego-network diagram, degree distribution, and PageRank analytical visualizations produced in MUSICINTEL.</p>
+                <div class="project-gallery-grid">
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- To add image: <img src="Images/MusicIntel/ego-network.png" alt="Ego-Network Diagram"> -->
+                            <span class="gallery-slot-icon">🕸️</span>
+                            <span class="gallery-slot-hint">Image slot — Ego-Network Diagram</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">2-Hop Ego-Network Diagram</span>
+                            <span class="gallery-slot-desc">Visualization of album loyalty (Karma Police → Paranoid Android 75.9% overlap) and cross-artist discovery.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- To add image: <img src="Images/MusicIntel/degree-distribution.png" alt="Degree Distribution"> -->
+                            <span class="gallery-slot-icon">📈</span>
+                            <span class="gallery-slot-hint">Image slot — Degree Distribution Chart</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">Degree Analysis (Scale-Free / Power-Law)</span>
+                            <span class="gallery-slot-desc">Log-log distribution confirming Scale-Free network topology across 38,474 nodes and 929,736 edges.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- To add image: <img src="Images/MusicIntel/pagerank.png" alt="PageRank Chart"> -->
+                            <span class="gallery-slot-icon">🏆</span>
+                            <span class="gallery-slot-hint">Image slot — PageRank Rankings</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">PageRank Centrality Analysis</span>
+                            <span class="gallery-slot-desc">Top-ranked influential tracks and artists computed in 11.6 seconds on Spark GraphFrames.</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-slot">
+                        <div class="gallery-slot-frame">
+                            <!-- To add image: <img src="Images/MusicIntel/connected-components.png" alt="Connected Components"> -->
+                            <span class="gallery-slot-icon">🔗</span>
+                            <span class="gallery-slot-hint">Image slot — Connected Components</span>
+                        </div>
+                        <div class="gallery-slot-caption">
+                            <span class="gallery-slot-title">Connected Components &amp; Genre Coverage</span>
+                            <span class="gallery-slot-desc">100% giant component verification and 2-stage LEFT JOIN genre enrichment results (8% → 62.4%).</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- İletişim -->
         <section class="panel" id="contact">
             <div class="contact-area">
@@ -676,8 +883,8 @@
             document.querySelectorAll('.event-desc[data-desc-tr]').forEach(el => {
                 el.textContent = lang === 'tr' ? el.dataset.descTr : el.dataset.descEn;
             });
-            // Tüm rich content bloklarının dilini güncelle
-            document.querySelectorAll('[id$="-rich-content"] .rich-lang-block').forEach(block => {
+            // Tüm rich content ve galeri bloklarının dilini güncelle
+            document.querySelectorAll('[id$="-rich-content"] .rich-lang-block, [id$="-gallery-content"] .rich-lang-block').forEach(block => {
                 block.style.display = block.dataset.lang === lang ? 'block' : 'none';
             });
             // Eğer rich content'li bir kart açıksa detailDesc'i de yenile
@@ -686,9 +893,14 @@
                 if (richSource) {
                     detailDesc.innerHTML = '';
                     const clone = richSource.cloneNode(true);
+                    clone.removeAttribute('id');
                     clone.style.display = 'block';
                     detailDesc.appendChild(clone);
                 }
+            }
+            // Eğer özel galerisi olan bir kart açıksa galeri sekmesini de yenile
+            if (currentCard) {
+                renderProjectGallery(currentCard);
             }
             if (currentCard) {
                 detailDate.textContent = lang === 'tr' ? currentCard.dataset.dateTr : currentCard.dataset.dateEn;
@@ -728,7 +940,30 @@
         const detailTech = document.getElementById('detailTech');
         const detailDate = document.getElementById('detailDate');
         const detailDesc = document.getElementById('detailDesc');
+        const galleryPane = document.getElementById('pane-gallery');
+        const defaultGalleryHTML = galleryPane.innerHTML;
         let previousPanel = 'games';
+
+        function renderProjectGallery(card) {
+            const galleryId = card.dataset.galleryId;
+            if (galleryId) {
+                const gallerySource = document.getElementById(galleryId);
+                if (gallerySource) {
+                    galleryPane.innerHTML = '';
+                    const clone = gallerySource.cloneNode(true);
+                    clone.removeAttribute('id');
+                    clone.style.display = 'block';
+                    clone.querySelectorAll('.rich-lang-block').forEach(block => {
+                        block.style.display = block.dataset.lang === currentLang ? 'block' : 'none';
+                    });
+                    galleryPane.appendChild(clone);
+                    return;
+                }
+            }
+            galleryPane.innerHTML = defaultGalleryHTML;
+            const emptyText = galleryPane.querySelector('[data-i18n="galleryEmpty"]');
+            if (emptyText) emptyText.textContent = i18n[currentLang].galleryEmpty;
+        }
 
         document.querySelectorAll('.project-card').forEach(card => {
             card.addEventListener('click', () => {
@@ -753,7 +988,11 @@
                         detailDesc.classList.add('rich-detail-desc');
                         detailDesc.classList.remove('project-detail-desc');
                         const clone = richSource.cloneNode(true);
+                        clone.removeAttribute('id');
                         clone.style.display = 'block';
+                        clone.querySelectorAll('.rich-lang-block').forEach(block => {
+                            block.style.display = block.dataset.lang === currentLang ? 'block' : 'none';
+                        });
                         detailDesc.appendChild(clone);
                     }
                 } else {
@@ -761,6 +1000,9 @@
                     detailDesc.classList.add('project-detail-desc');
                     detailDesc.textContent = currentLang === 'tr' ? card.dataset.descTr : card.dataset.descEn;
                 }
+
+                // Galeri sekmesini güncelle
+                renderProjectGallery(card);
 
                 // GitHub ve itch.io bağlantılarını data attribute'lardan oku
                 const githubBtn = document.getElementById('detailGithub');
